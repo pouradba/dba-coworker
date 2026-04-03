@@ -7,7 +7,7 @@
 <p align="center">
   <strong>AI-Powered PostgreSQL Database Administration Tool</strong><br>
   Built for DBAs who want pgAdmin + SSMS + dbForge + DBtune — all in one tool, with AI superpowers.<br>
-  <em>AMVANA | PouraDBA</em>
+  <em>AMVANA Software India Pvt. Ltd. | PouraDBA</em>
 </p>
 
 <p align="center">
