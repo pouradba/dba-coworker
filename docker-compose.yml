@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  poura-dba:
+    build: .
+    container_name: poura-dba-suite
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./data:/app/backend/data
+    environment:
+      - PORT=4000
+      - NODE_ENV=production
+    restart: unless-stopped
+    # Add your network if needed to reach PG servers
+    # networks:
+    #   - your_network

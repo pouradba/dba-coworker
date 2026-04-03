@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+.npm
+
+# Build output
+frontend/dist/
+
+# Sensitive files — NEVER commit these
+backend/servers.json
+backend/api_key.json
+backend/query_history.json
+backend/cdc_config.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Temp
+tmp/
+temp/
