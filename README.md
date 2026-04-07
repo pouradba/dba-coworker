@@ -60,9 +60,49 @@ Unlike traditional monitoring tools that just show you data, DBA Coworker **unde
 
 ### Installation
 
+#### Option 1: Download Release (Recommended)
+
+1. Download the latest release zip from [GitHub Releases](https://github.com/PouraDBA/dba-coworker/releases)
+2. Extract the zip to your preferred location (e.g., `D:\dba-coworker`)
+
+#### Option 2: Clone from GitHub
+
 ```bash
-# Clone the repository
 git clone https://github.com/PouraDBA/dba-coworker.git
+cd dba-coworker
+```
+
+### Starting the Application
+
+#### Windows (PowerShell)
+
+```powershell
+cd D:\dba-coworker
+
+# If you get an execution policy error, run this first (current session only):
+Set-ExecutionPolicy -ExecutionPolicy Bypass -Scope Process
+
+.\start.ps1
+```
+
+#### Windows (Command Prompt)
+
+```cmd
+cd D:\dba-coworker
+start.bat
+```
+
+#### Windows (Manual)
+
+```powershell
+cd D:\dba-coworker\backend
+npm install
+node server.js
+```
+
+#### Linux / macOS
+
+```bash
 cd dba-coworker
 
 # Install backend dependencies
